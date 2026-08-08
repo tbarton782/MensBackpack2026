@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Yellow Aster Butte Trip//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:yellow-aster-butte-20260909@trail-day-adventure.tbarton782.chatgpt.site
+DTSTAMP:20260714T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260912
+SUMMARY:Yellow Aster Butte Backpacking Trip
+LOCATION:Yellow Aster Butte Trailhead\, 48.9435\, -121.6625
+DESCRIPTION:Three-day North Cascades backpacking trip. Leave Everett at 6:00 AM on Sept 9 and arrive at the Yellow Aster Butte trailhead at 8:30 AM. Yellow Aster Butte on Day 1\; Tomyhoi Peak and Pipe Smoking and God chat on Day 2\; hike out on Day 3. Trip details: https://trail-day-adventure.tbarton782.chatgpt.site
+URL:https://trail-day-adventure.tbarton782.chatgpt.site
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Yellow Aster Butte trip begins tomorrow — leave Everett at 6:00 AM.
+END:VALARM
+END:VEVENT
+END:VCALENDAR
